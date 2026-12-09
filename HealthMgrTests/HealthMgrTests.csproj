@@ -18,6 +18,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\HealthMgr\HealthMgr.csproj" />
+    <ProjectReference Include="..\WebBMI\WebBMI.csproj" />
   </ItemGroup>
 
 </Project>

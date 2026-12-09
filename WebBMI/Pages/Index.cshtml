@@ -19,6 +19,7 @@
                         計算BMI
                     </span>
                     <div class="card-body">
+                        <div asp-validation-summary="All" class="text-danger"></div>
                         <label>身高:</label>
                         <input name="fieldHeight" class="form-control" type="text" value="@Model.fieldHeight" />
                         <label>體重:</label>
@@ -28,6 +29,14 @@
                         <label>
                             BMI :  @Model.BmiResult
                         </label>
+                        @if (!string.IsNullOrEmpty(Model.HealthAdvice))
+                        {
+                            <div class="mt-3" role="status">
+                                <strong>健康建議：</strong>
+                                <p>@Model.HealthAdvice</p>
+                                <small>依臺灣成人 BMI 分類提供一般建議，不能取代專業醫療評估。</small>
+                            </div>
+                        }
                     </div>
             </form>
         </div>
